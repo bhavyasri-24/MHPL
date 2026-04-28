@@ -1,0 +1,31 @@
+[
+  {
+    "username": "auctioneer",
+    "password": "auction123",
+    "role": "AUCTIONEER"
+  },
+  {
+    "username": "warriors_manager",
+    "password": "manager123",
+    "role": "MANAGER",
+    "teamName": "Warriors"
+  },
+  {
+    "username": "titans_manager",
+    "password": "manager123",
+    "role": "MANAGER",
+    "teamName": "Titans"
+  },
+  {
+    "username": "royals_manager",
+    "password": "manager123",
+    "role": "MANAGER",
+    "teamName": "Royals"
+  },
+  {
+    "username": "strikers_manager",
+    "password": "manager123",
+    "role": "MANAGER",
+    "teamName": "Strikers"
+  }
+]
